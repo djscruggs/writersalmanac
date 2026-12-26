@@ -8,7 +8,8 @@
     "node": ">=24"
   },
   "scripts": {
-    "build": "node src/main.ts",
+    "fetch": "node src/fetch.ts",
+    "build": "node src/build.ts",
     "test": "node --test 'src/**/__tests__/*.test.ts'",
     "typecheck": "tsc --noEmit"
   },
