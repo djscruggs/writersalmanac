@@ -1,0 +1,22 @@
+{
+  "name": "writersalmanac",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Podcast feed of original Writer's Almanac recordings",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node src/main.ts",
+    "test": "node --test 'src/**/__tests__/*.test.ts'",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
+  }
+}
